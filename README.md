@@ -8,6 +8,8 @@
 제조 물류 현장에서 상자를 처리하는 과정(인식 -> 운반 -> 분류/적재)을 자동화하기 위한 스마트 팩토리 물류 자동화 시스템입니다. 본 리포지토리는 시스템의 핵심 운반 역할을 담당하는 **FPGA(Basys 3) 기반 자율주행로봇 제어 모듈**을 포함하고 있습니다.
 
 ### Overall Architecture
+<img width="866" height="532" alt="image" src="https://github.com/user-attachments/assets/02d98ff9-613f-46c0-9a2c-d144bfc27198" />
+
 1. **상자 인식:** Pcam을 통해 상자를 인식
 2. **데이터 전송:** FPGA가 객체의 좌표 및 모양 정보를 UART로 전송
 3. **공간 판단:** Jetson AI가 적재함의 빈 공간을 추론 및 판단
@@ -22,6 +24,9 @@
 ---
 
 ## 🛠️ Detailed Architecture (담당 영역)
+<img width="864" height="471" alt="image" src="https://github.com/user-attachments/assets/9f9a4814-d476-43b1-b043-8eaa702a038d" />
+
+
 
 자율주행로봇의 모터 구동 및 Raspberry Pi(상위 제어기)와의 통신을 담당하는 FPGA 내부 하드웨어 아키텍처입니다.
 
